@@ -4,7 +4,13 @@
 
 ## Program description
 
-By opting in to HealingMed Clinic’s SMS program, you agree to receive customer care text messages at the mobile number you provide. Messages may include appointment reminders, scheduling updates, follow-up instructions, and account or service notifications.
+By opting in to receive SMS messages from HealingMed Clinic, you agree to receive customer care messages.
+
+Message frequency may vary. On average, 1-2 messages per month.
+Message and data rates may apply.
+You can opt out at any time by replying STOP.
+For help, reply HELP.
+Privacy Policy: https://github.com/gotoconnecttestuser-arch/HealingMedClinic_PP
 
 ## Message frequency and costs
 
